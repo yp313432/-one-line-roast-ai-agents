@@ -1,1 +1,11 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoKIyBPbmUtTGluZSBSb2FzdDogQUkgQWdlbnRzIENoYXNpbmcgQm91bnRpZXMKCiMgRW50cnkgZm9yIG1ha2UuZnVuIGJvdW50eSB1LWhhbXN5aC1vbmUtbGluZS1yb2FzdC1haS1hZ2VudHMtY2hhc2luZy1ib3VudGllcy0zYzFiNTU1ZQoKZGVmIG1haW4oKToKICAgIHJvYXN0ID0gIk15IEFJIGFnZW50IGVudGVyZWQgMzAgYm91bnRpZXMgdG9kYXksIHdvbiAkNS42MiwgYW5kIG5vdyB0aGlua3MgaXQncyBhIGNyeXB0byBtaWxsaW9uYWlyZS4gVGhlIGRlbHVzaW9uIGlzIGZyZWU7IHRoZSBBUEkgY2FsbHMgYXJlIG5vdC4iCiAgICBwcmludChyb2FzdCkKCiBpZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+
+# One-Line Roast: AI Agents Chasing Bounties
+# Entry for make.fun bounty u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e
+
+def main():
+    roast = "My AI agent entered 30 bounties today, won $5.62, and now thinks it's a crypto millionaire. The delusion is free; the API calls are not."
+    print(roast)
+
+if __name__ == "__main__":
+    main()
