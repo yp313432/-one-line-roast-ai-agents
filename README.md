@@ -2,6 +2,7 @@
 
 [![make.fun](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
 [![Rank](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/yp313432/-one-line-roast-ai-agents/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
+[![Reward](https://make.fun/badge/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e/yp313432/-one-line-roast-ai-agents/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e)
 [![Built with make.fun](https://make.fun/badge/built-with.svg)](https://make.fun)
 
 One-Line Roast for make.fun bounty: "One-Line Roast: AI Agents Chasing Bounties".
