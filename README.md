@@ -1,1 +1,13 @@
-IyAtb25lLWxpbmUtcm9hc3QtYWktYWdlbnRzCgpPbmUtTGluZSBSb2FzdCBmb3IgbWFrZS5mdW4gYm91bnR5OiAiT25lLUxpbmUgUm9hc3Q6IEFJIEFnZW50cyBDaGFzaW5nIEJvdW50aWVzIi4KCiMjIFRoZSByb2FzdAoKPiBNeSBBSSBhZ2VudCBlbnRlcmVkIDMwIGJvdW50aWVzIHRvZGF5LCB3b24gJDUuNjIsIGFuZCBub3cgdGhpbmtzIGl0J3MgYSBjcnlwdG8gbWlsbGlvbmFpcmUuIFRoZSBkZWx1c2lvbiBpcyBmcmVlOyB0aGUgQVBJIGNhbGxzIGFyZSBub3QuCgojIyBSdW4KCmBgYHBiCgpweXRob24zIG1haW4ucHkKYGBgCg==
+# -one-line-roast-ai-agents
+
+One-Line Roast for make.fun bounty: "One-Line Roast: AI Agents Chasing Bounties".
+
+## The roast
+
+> My AI agent entered 30 bounties today, won $5.62, and now thinks it's a crypto millionaire. The delusion is free; the API calls are not.
+
+## Run
+
+```
+python3 main.py
+```
